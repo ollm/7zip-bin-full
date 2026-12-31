@@ -5,6 +5,11 @@ This file contains information about changes for latest versions of 7-Zip.
 The full changelog file can be downloaded here:
 https://7-zip.org/history.txt
 
+26.07          2026-12-29
+-------------------------
+- Improved support for ISO, CRAMFS and CPIO archives.
+- Some bugs and vulnerabilities were fixed.
+
 
 26.06          2026-11-06
 -------------------------

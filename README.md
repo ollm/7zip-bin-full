@@ -1,5 +1,5 @@
 # 7-Zip precompiled binaries
-### Current version `26.06`
+### Current version `26.07`
 Downloaded from https://github.com/ip7z/7zip/releases
 
 > [!NOTE]
@@ -101,7 +101,7 @@ All same binaries are available except for Windows arm.
 ### Formats
 
 ```none
-7-Zip (z) 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+7-Zip (z) 26.07 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-12-29
  64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
 
 
@@ -141,7 +141,7 @@ Formats:
     ......................  QCOW     qcow qcow2 qcow2c Q F I FB 00 00 00
     ...F..................  Rar      rar r00       R a r ! 1A 07 00
     ...F..................  Rar5     rar r00       R a r ! 1A 07 01 00
-    ......................  Rpm      rpm           ED AB EE DB
+    ......................  Rpm      rpm           ED AB EE DB 03 00 00
     K.....................  SWF      swf           F W S
     ....M.................  SWFc     swf (~.swf)   C W S  ||  Z W S
     ......................  Sparse   simg img      : FF & ED 01 00
@@ -211,7 +211,7 @@ Hashers:
 ### Flags
 
 ```none
-7-Zip (z) 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+7-Zip (z) 26.07 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-12-29
  64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
 
 Usage: 7zz <command> [<switches>...] <archive_name> [<file_names>...] [@listfile]
